@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
@@ -31,5 +32,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
