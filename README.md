@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
+| [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
 |  |
@@ -43,4 +45,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0050-powx-n) |
+## Stack
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
