@@ -4,5 +4,5 @@ class Solution:
         for i in range(n):
             digits=''.join(map(str, digits))
         l = int(digits)+1
-        t=list(map(int, str(abs(l))))
+        t=list(map(int, str(l)))
         return t
