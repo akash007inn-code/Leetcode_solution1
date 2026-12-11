@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
+| [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
 ## Newton's Method
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
 |  |
@@ -78,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2778-sum-of-squares-of-special-elements) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
