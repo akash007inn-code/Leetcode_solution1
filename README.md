@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0066-plus-one) |
 | [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
