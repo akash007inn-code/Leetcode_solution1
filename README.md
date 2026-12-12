@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
@@ -83,5 +85,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
