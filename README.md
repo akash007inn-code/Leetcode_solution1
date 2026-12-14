@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -21,16 +22,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
 | [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## Counting
 |  |
@@ -47,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
@@ -107,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
