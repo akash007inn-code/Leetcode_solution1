@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Newton's Method
 |  |
 | ------- |
