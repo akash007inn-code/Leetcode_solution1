@@ -30,11 +30,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0389-find-the-difference) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0389-find-the-difference) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## Counting
 |  |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
+| [0389-find-the-difference](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0389-find-the-difference) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0389-find-the-difference) |
 ## Linked List
 |  |
 | ------- |
