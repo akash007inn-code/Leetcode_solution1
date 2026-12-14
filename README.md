@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0371-sum-of-two-integers) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Newton's Method
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2180-count-integers-with-even-digit-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
