@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0258-add-digits) |
+| [0342-power-of-four](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0050-powx-n) |
+| [0342-power-of-four](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0342-power-of-four) |
 ## Stack
 |  |
 | ------- |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
+| [0342-power-of-four](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
 | ------- |
