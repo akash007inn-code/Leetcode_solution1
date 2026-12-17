@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2364-count-number-of-bad-pairs](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2364-count-number-of-bad-pairs) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Newton's Method
