@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0202-happy-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Binary Search
 |  |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0389-find-the-difference) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0069-sqrtx) |
+| [0202-happy-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0258-add-digits) |
@@ -151,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
