@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0202-happy-number) |
+| [0344-reverse-string](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0344-reverse-string) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Binary Search
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0067-add-binary) |
+| [0344-reverse-string](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0389-find-the-difference) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
