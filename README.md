@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2364-count-number-of-bad-pairs](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2364-count-number-of-bad-pairs) |
 | [2413-smallest-even-multiple](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2427-number-of-common-factors) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
+| [2427-number-of-common-factors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Simulation
 |  |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2427-number-of-common-factors) |
 ## Primality Test
 |  |
 | ------- |
@@ -189,10 +192,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2427-number-of-common-factors) |
 ## Geometry
 |  |
 | ------- |
