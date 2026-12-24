@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0371-sum-of-two-integers) |
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
+| [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2364-count-number-of-bad-pairs](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2364-count-number-of-bad-pairs) |
 | [2413-smallest-even-multiple](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2413-smallest-even-multiple) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Simulation
 |  |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2413-smallest-even-multiple) |
 ## Primality Test
 |  |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
 ## Prime Number Sieve
 |  |
 | ------- |
@@ -172,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0202-happy-number) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
