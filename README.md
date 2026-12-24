@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0456-132-pattern) |
 | [0977-squares-of-a-sorted-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2364-count-number-of-bad-pairs) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0989-add-to-array-form-of-integer) |
 | [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2364-count-number-of-bad-pairs](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2364-count-number-of-bad-pairs) |
 | [2413-smallest-even-multiple](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2413-smallest-even-multiple) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/0258-add-digits) |
 | [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2413-smallest-even-multiple) |
 ## Primality Test
 |  |
@@ -180,4 +183,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1952-three-divisors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
