@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2579-count-total-number-of-colored-cells](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/2579-count-total-number-of-colored-cells) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/akash007inn-code/Leetcode_solution1/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Newton's Method
 |  |
